@@ -16,6 +16,7 @@ INSERT INTO employee VALUES
 (1,'Vijay','IT',60000,'abc123'),
 (2,'Rahul','HR',50000,'xyz456');
 
+
 -- Public View (Hide Sensitive Data)
 
 CREATE VIEW employee_public AS

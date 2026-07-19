@@ -8,7 +8,6 @@ It is software that creates, manages, updates, deletes and secures databases.
 
 Simple Definition:
 DBMS is software used to manage databases.
-
 ---
 
 ## Why Do We Need DBMS?
